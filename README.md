@@ -1,6 +1,6 @@
 # Dubai World · Landing page do grupo VIP
 
-Página de captação para o grupo VIP de WhatsApp da Dubai World (perfumaria árabe).
+Página de captação para o grupo VIP de WhatsApp da Dubai World (perfumaria árabe).6
 Domínio previsto: `grupo.dubaiworld.com.br` (Vercel).
 
 ## Stack
