@@ -1,7 +1,7 @@
-import { WhatsappLogoIcon } from '@phosphor-icons/react/dist/csr/WhatsappLogo'
 import { motion, useReducedMotion } from 'framer-motion'
 import { GROUP_URL, isGroupLinkPending } from '../config'
 import { trackGroupClick } from '../lib/track'
+import { WhatsAppLogo } from './brand/WhatsAppLogo'
 
 type Props = {
   /** Onde o botão está na página (vai para o evento de clique). */
@@ -38,7 +38,12 @@ export function CtaButton({ location, size = 'lg', id, className = '' }: Props) 
         className,
       ].join(' ')}
     >
-      <WhatsappLogoIcon aria-hidden="true" weight="fill" className="size-6 shrink-0" />
+      <WhatsAppLogo
+        className={[
+          'shrink-0 drop-shadow-[0_1px_1.5px_rgba(74,16,20,0.35)]',
+          size === 'lg' ? 'size-7 lg:size-8' : 'size-6',
+        ].join(' ')}
+      />
       <span>Entrar no grupo VIP</span>
     </motion.a>
   )
