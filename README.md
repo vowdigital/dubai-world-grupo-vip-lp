@@ -8,7 +8,7 @@ Domínio previsto: `grupo.dubaiworld.com.br` (Vercel).
 - React 19 + TypeScript + Vite
 - Tailwind CSS v4 (tokens da marca em `src/index.css`)
 - GSAP + ScrollTrigger: abertura do isotipo, decant que enche no scroll, parallax do vídeo
-- Framer Motion: botão, abas Decants/Kits, botão flutuante
+- Framer Motion: botão, abas Decants/Kits, botão flutuanteaa
 - Lenis: rolagem suave
 - WebGL puro: fumaça de fundo (`src/components/SmokeCanvas.tsx`)
 
