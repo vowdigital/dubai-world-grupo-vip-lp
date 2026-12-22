@@ -103,7 +103,7 @@
     }
   }
 
-  /* Arco: a "arquitetura" do isotipo, usada como moldura de foto e vídeo. */
+  /* Arco: a "arquitetura" do isotipo, usada como moldura das fotos dos produtos. */
   .arch {
     border-radius: 999px 999px 1.25rem 1.25rem;
   }
