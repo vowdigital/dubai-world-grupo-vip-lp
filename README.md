@@ -41,6 +41,7 @@ npm run dev
 | Vantagens do grupo | `src/components/Benefits.tsx` |
 | Produtos, fotos e preços | `src/data/products.ts` e `src/assets/produtos/` |
 | Chamada final e rodapé | `src/components/FinalCta.tsx` |
+| Filme da Coleção Dubai (acima do rodapé) | `src/components/BrandFilm.tsx` e `src/assets/media/colecao-dubai-*` |
 | Cores e fontes | `src/index.css` (`@theme`) |
 | Clima da fumaça por seção | `src/hooks/useAtmosphere.ts` |
 
@@ -54,4 +55,7 @@ e aponte o domínio `grupo.dubaiworld.com.br` (CNAME para `cname.vercel-dns.com`
 - Logo, cores e fontes: manual da marca no Drive do cliente (Trajan Pro 3 e Montserrat; na web a Trajan é
   substituída pela Cinzel, que tem o mesmo desenho de capitulares).
 - Vídeo: `VIDEOS/produção de decants.mp4` do Drive, recortado sem as legendas.
+- Filme da Coleção Dubai: `DUBAI (1).mp4` enviado pelo cliente (4K, 516 MB). O original fica em `originais/`,
+  fora do git; a página usa versões 1080p (12 MB) e 720p (6 MB) feitas com ffmpeg (H.264, 30 fps).
+  A 720p vai para telas em que o vídeo aparece com até 1300 pixels reais de largura.
 - Fotos e nomes dos produtos: loja `www.dubaiworld.com.br`.

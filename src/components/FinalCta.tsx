@@ -2,6 +2,7 @@ import { InstagramLogoIcon } from '@phosphor-icons/react/dist/csr/InstagramLogo'
 import { useRef } from 'react'
 import { COMPANY, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '../config'
 import { gsap, MOTION_OK, useGSAP } from '../lib/gsap'
+import { BrandFilm } from './BrandFilm'
 import { Isotype } from './brand/Isotype'
 import { Wordmark } from './brand/Wordmark'
 import { CtaButton } from './CtaButton'
@@ -33,7 +34,7 @@ export function FinalCta() {
     <div ref={root} id="final">
       <section
         aria-labelledby="final-titulo"
-        className="relative flex min-h-[92svh] flex-col items-center justify-center px-6 py-24 text-center"
+        className="relative flex min-h-[70svh] flex-col items-center justify-center px-6 pt-24 pb-16 text-center lg:pb-20"
       >
         <Isotype className="h-28 w-auto lg:h-36" />
         <h2 id="final-titulo" className="mt-10 max-w-2xl text-[clamp(1.75rem,7.4vw,3.25rem)]">
@@ -46,6 +47,8 @@ export function FinalCta() {
           <CtaButton id="final-cta" location="final" />
         </div>
       </section>
+
+      <BrandFilm />
 
       <footer className="border-t border-bone/15 px-6 pt-10 pb-[max(2.5rem,env(safe-area-inset-bottom))]">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 text-center sm:flex-row sm:justify-between sm:text-left">
