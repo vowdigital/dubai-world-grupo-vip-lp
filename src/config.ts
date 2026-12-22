@@ -1,11 +1,11 @@
 /**
  * Links e identificadores da página.
  *
- * PENDENTE: o link de convite do grupo VIP ainda não foi enviado pelo cliente.
- * Defina VITE_GROUP_URL (arquivo .env local e nas variáveis de ambiente da Vercel)
- * com o link no formato https://chat.whatsapp.com/XXXXXXXXXXXX
+ * Link de convite do grupo VIP no WhatsApp, usado pelos três botões da página.
+ * Para trocar sem mexer no código, defina VITE_GROUP_URL (.env ou variáveis da Vercel).
  */
-export const GROUP_URL: string = import.meta.env.VITE_GROUP_URL ?? ''
+export const GROUP_URL: string =
+  import.meta.env.VITE_GROUP_URL || 'https://chat.whatsapp.com/Lh6Zyg2lvnzAMuBx5y8huY'
 
 export const isGroupLinkPending = !/^https:\/\/chat\.whatsapp\.com\/\w+/.test(GROUP_URL)
 

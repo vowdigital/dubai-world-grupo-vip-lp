@@ -16,7 +16,7 @@ Domínio previsto: `grupo.dubaiworld.com.br` (Vercel).
 
 ```bash
 npm install
-cp .env.example .env   # e preencha o link do grupo
+cp .env.example .env   # opcional: pixel da Meta
 npm run dev
 ```
 
@@ -24,8 +24,8 @@ npm run dev
 
 ## Antes de publicar
 
-1. **Link do grupo** (pendente): defina `VITE_GROUP_URL` no `.env` e nas variáveis de ambiente da Vercel.
-   Sem ele o botão fica inativo e, em desenvolvimento, aparece um aviso no topo da página.
+1. **Link do grupo**: já está em `src/config.ts` (`GROUP_URL`). Para trocar sem mexer no código,
+   defina `VITE_GROUP_URL` no `.env` ou nas variáveis de ambiente da Vercel.
 2. **Pixel da Meta** (opcional): defina `VITE_META_PIXEL_ID`. O clique no botão dispara `Lead`
    e também `grupo_vip_click` no `dataLayer`.
 3. **Textos das vantagens** (`src/components/Benefits.tsx`): confirme com o cliente o que o grupo entrega de fato.
