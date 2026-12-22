@@ -55,7 +55,7 @@ export function DecantFilm() {
   return (
     <div
       ref={frame}
-      className="arch relative mx-auto aspect-[4/5] w-full max-w-[22rem] overflow-hidden bg-noite shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] ring-1 ring-gold/45"
+      className="relative mx-auto aspect-[4/5] w-full max-w-[22rem] overflow-hidden rounded-[1.25rem] bg-noite shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] ring-1 ring-gold/45"
     >
       <video
         ref={video}
