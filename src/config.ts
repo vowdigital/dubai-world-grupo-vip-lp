@@ -12,9 +12,6 @@ export const isGroupLinkPending = !/^https:\/\/chat\.whatsapp\.com\/\w+/.test(GR
 export const INSTAGRAM_URL = 'https://instagram.com/dubaiworld.oficial'
 export const INSTAGRAM_HANDLE = '@dubaiworld.oficial'
 
-/** Opcional: ID do Pixel da Meta. Sem ele, nenhum script de terceiros é carregado. */
-export const META_PIXEL_ID: string = import.meta.env.VITE_META_PIXEL_ID ?? ''
-
 export const COMPANY = {
   legalName: 'Luxscent Perfumes e Cosméticos Ltda',
   cnpj: '62.333.397/0001-90',

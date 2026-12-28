@@ -16,7 +16,7 @@ Domínio previsto: `grupo.dubaiworld.com.br` (Vercel)
 
 ```bash
 npm install
-cp .env.example .env   # opcional: pixel da Meta
+cp .env.example .env   # opcional: link do grupo
 npm run dev
 ```
 
@@ -26,8 +26,8 @@ npm run dev
 
 1. **Link do grupo**: já está em `src/config.ts` (`GROUP_URL`). Para trocar sem mexer no código,
    defina `VITE_GROUP_URL` no `.env` ou nas variáveis de ambiente da Vercel.
-2. **Pixel da Meta** (opcional): defina `VITE_META_PIXEL_ID`. O clique no botão dispara `Lead`
-   e também `grupo_vip_click` no `dataLayer`.
+2. **Pixel da Meta**: `PageView` e `Lead` são disparados pelo GTM (`GTM-TS9RK7KT`), não pelo código.
+   O clique no botão também envia `grupo_vip_click` ao `dataLayer`.
 3. **Textos das vantagens** (`src/components/Benefits.tsx`): confirme com o cliente o que o grupo entrega de fato.
 4. **Preços** (`src/data/products.ts`): conferidos na loja em 18/12/2026. Revise antes de cada campanha
    ou use `priceFrom: null` para esconder.
